@@ -20,7 +20,7 @@ npm run dev
 
 ## Live Demo
 
-Netlify link: YOUR_NETLIFY_LINK_HERE
+Netlify link: https://visitor-frontend.netlify.app
 
 ## Backend
 
